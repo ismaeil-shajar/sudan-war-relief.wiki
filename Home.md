@@ -11,6 +11,6 @@ This case management web application is designed for organizations that respond 
 
 The WhatsApp bot channel allows users to submit their needs and cases, which are then forwarded to the Nidaa web app. The chatbot can also support live chat for direct communication between users and service providers.
 
-### 3. API gateway
+### 3. [API Gateway](https://github.com/ismaeil-shajar/sudan-war-relief/wiki/API-Gateway)
 
 The open REST API channel aims to integrate all platforms and services through a single high-performance gateway. It provides an easy way to send cases and needs to multiple services and allows for the simple configuration of new services.
