@@ -7,7 +7,7 @@ Currently, we have three ongoing projects that can be integrated with other plat
 
 This case management web application is designed for organizations that respond to needs and cases. It enables these organizations and volunteers to coordinate their efforts and to follow up and report on cases, thus improving accountability and transparency. The web app is administered by a joint team from the initiative and the supporting organizations. The teams have multiple access levels, from user to volunteer to admin.
 
-### 2. Nidaa Chat bot
+### 2. [Nidaa Chat bot](https://github.com/ismaeil-shajar/sudan-war-relief/wiki/Nidaa-Chat-bot)
 
 The WhatsApp bot channel allows users to submit their needs and cases, which are then forwarded to the Nidaa web app. The chatbot can also support live chat for direct communication between users and service providers.
 
