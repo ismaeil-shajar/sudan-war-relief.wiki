@@ -3,7 +3,7 @@ This GitHub repository includes all documentation and progress updates related t
 
 ## Projects:
 Currently, we have three ongoing projects that can be integrated with other platforms and services. 
-### 1. Nidaa web application
+### 1. [Nidaa web application](https://github.com/ismaeil-shajar/sudan-war-relief/wiki/Nidaa-web-application)
 
 This case management web application is designed for organizations that respond to needs and cases. It enables these organizations and volunteers to coordinate their efforts and to follow up and report on cases, thus improving accountability and transparency. The web app is administered by a joint team from the initiative and the supporting organizations. The teams have multiple access levels, from user to volunteer to admin.
 
