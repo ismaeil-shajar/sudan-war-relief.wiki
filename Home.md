@@ -1,5 +1,5 @@
 
-This GitHub repository includes all documentation and progress updates related to the Sudan War Relief Project, which aims to provide assistance to those affected by the ongoing war in Sudan. The project team consists of volunteers and experts in various fields, including humanitarian aid, logistics, and technology.
+This GitHub repository includes all documentation and progress updates related to the Sudan Tech Response Project, which aims to provide assistance to those affected by the ongoing war in Sudan. The project team consists of volunteers and experts in various fields, including humanitarian aid, logistics, and technology.
 
 ## Projects:
 Currently, we have three ongoing projects that can be integrated with other platforms and services. 
